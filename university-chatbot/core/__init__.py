@@ -1,0 +1,1 @@
+"""Campus AI core services."""

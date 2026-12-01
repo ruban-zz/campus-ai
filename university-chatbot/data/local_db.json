@@ -1,0 +1,83 @@
+{
+ "admins": [
+  {
+   "username": "ruban_admin",
+   "password": "b'$2b$12$Y3uj.2vM09F9yDpfolsSiulThF6xNyCVh4YSfNkbl08evIy4Tslbu'",
+   "_id": "cbd67b15-d05e-42ae-aa42-09d4b49e61b5"
+  }
+ ],
+ "course_data": [
+  {
+   "courses": {
+    "B.Tech": {
+     "duration": "4 years",
+     "fees": "60,000 INR per semester",
+     "semesters": 8,
+     "subjects": {
+      "Sem 1": [
+       "Mathematics 1",
+       "Physics",
+       "Chemistry",
+       "Engineering Mechanics",
+       "Computer Programming"
+      ]
+     }
+    },
+    "B.Sc": {
+     "duration": "3 years",
+     "fees": "40,000 INR per semester",
+     "semesters": 6,
+     "subjects": {
+      "Sem 1": [
+       "Biology",
+       "Chemistry",
+       "Physics",
+       "Mathematics",
+       "Computer Applications"
+      ]
+     }
+    },
+    "BCA": {
+     "duration": "3 years",
+     "fees": "50,000 INR per semester",
+     "semesters": 6,
+     "subjects": {
+      "Sem 1": [
+       "C Programming",
+       "Digital Electronics",
+       "Mathematics",
+       "Statistics",
+       "English"
+      ]
+     }
+    }
+   },
+   "_id": "cc694b14-3d31-4701-b2e0-3f2bfb218223"
+  }
+ ],
+ "users": [
+  {
+   "user_id": "a0b4a826-d9b9-4626-b86a-3e3debefddad",
+   "created_at": {
+    "__dt__": "2026-11-22T20:03:38.007078"
+   },
+   "last_active": {
+    "__dt__": "2026-11-22T20:03:38.007078"
+   },
+   "access_count": 1,
+   "_id": "f5a1ce56-180c-431c-9396-a7386a9c0b65"
+  }
+ ],
+ "audit_log": [
+  {
+   "timestamp": {
+    "__dt__": "2026-11-22T20:04:09.979364+05:30"
+   },
+   "action": "login_failed",
+   "user": "",
+   "status": "failed",
+   "ip": "local",
+   "_id": "a1fdbf8e-88a2-446f-8a4c-8dbf66e831a9"
+  }
+ ]
+}
