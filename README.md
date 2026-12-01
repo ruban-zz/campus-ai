@@ -7,7 +7,6 @@ The assistant runs on a local **Ollama** model (`qwen3:1.7b`) by default, so no 
 > **Developed by:** T, Bala ruban & V, Mathan raj  
 > **Contact:** [balarupant@gmail.com](mailto:balarupant@gmail.com) · [mathanraj9351@gmail.com](mailto:mathanraj9351@gmail.com)
 
-![Campus AI project image](static/campus-bg.jpg)
 
 ---
 
