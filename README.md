@@ -4,7 +4,7 @@ Campus AI is an AI-powered admissions assistant for **Campus University**. It an
 
 The assistant runs on a local **Ollama** model (`qwen3:1.7b`) by default, so no paid API key is required. Conversations and settings are stored in **MongoDB Atlas** when it is reachable, with an automatic local JSON fallback for offline use.
 
-> **Developed by:** T, Bala ruban & V, Mathan raj  
+> **Developed by:** T. Bala ruban & V. Mathan raj  
 > **Contact:** [balarupant@gmail.com](mailto:balarupant@gmail.com) · [mathanraj9351@gmail.com](mailto:mathanraj9351@gmail.com)
 
 
@@ -263,8 +263,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## ✍️ Created by
 
-- **T, Bala ruban** — [balarupant@gmail.com](mailto:balarupant@gmail.com)
-- **V, Mathan raj** — [mathanraj9351@gmail.com](mailto:mathanraj9351@gmail.com)
+- **T. Bala ruban** — [balarupant@gmail.com](mailto:balarupant@gmail.com)
+- **V. Mathan raj** — [mathanraj9351@gmail.com](mailto:mathanraj9351@gmail.com)
 
 ---
 
